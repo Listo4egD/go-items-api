@@ -1,0 +1,39 @@
+# Binaries and build output
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace / vendor (если появится)
+go.work
+go.work.sum
+/vendor/
+
+# Coverage
+coverage.*
+*.coverprofile
+*.prof
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+*.local
+
+# Logs
+*.log
